@@ -1,0 +1,54 @@
+    <!DOCTYPE html>
+    <html lang="en" dir="ltr">
+    <head>
+        <meta charset="UTF-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>To do list</title>
+        <link rel="stylesheet" href="style.css" />
+
+    </head>
+    <body>
+        <div class="splash-screen">
+            <div class="splash-text">
+                <h1 class="logo">To Do List</h1>
+                <p class="tagline">Plan it. Do it. Finish it.</p>
+            </div>
+
+            <!-- Container to show one image at a time -->
+            <div class="icon-container">
+                <img src="https://cdn-icons-png.flaticon.com/512/1827/1827392.png" class="splash-icon" id="icon" alt="Animated Icon" />
+            </div>
+        </div>
+
+
+        <main>
+            <h1>To do list</h1>
+            <div class="container">
+                <div class="form">
+                    <input type="text" class="input" placeholder="Write your task name">
+                    <input type="submit" class="add" value="Add" >
+                </div>
+
+                <div class="btns">
+                    <button class="all">All</button>
+                    <button class="done">Done</button>
+                    <button class="not-done">Patchy</button>
+                </div>
+
+                <div class="tasks"></div>
+    
+                <div class="notes-input">
+                    <div class="input">
+                        <textarea name="" id="note-text" placeholder="Write your notes"></textarea>
+                        <button id="note-add" class="add">Add</button>
+                    </div>
+                </div>
+
+                <div class="notes"></div>
+            </div>
+        </main>
+
+        <script src="script.js"></script>
+    </body>
+    </html>
